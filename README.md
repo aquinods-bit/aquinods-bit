@@ -3,7 +3,7 @@
 Inline-style: 
 ![alt text](/icon48.png "Logo Title Text 1")
 
-🎓 Computer Science Student  
+🎓 CITA Major : Digital Media
 💻 Passionate about Software Development, Problem Solving, and Systems Programming  
 🚀 Currently building Java applications, Unity projects, and mobile apps  
 
